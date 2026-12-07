@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "trendradar-x-intelligence",
-  "version": "1.0.0",
-  "description": "Find high-signal customer pain points and questions on X, verify evidence, and turn them into actionable content opportunities.",
+  "version": "1.1.0",
+  "description": "X audience and competitor intelligence: uncover customer pain points, analyse competitor positioning and breakout posts, study audience reactions, and turn evidence into original content strategies.",
   "author": {
     "name": "Yvette Laurent"
   },
@@ -12,9 +12,12 @@
     "x",
     "twitter",
     "social-listening",
-    "customer-research",
-    "pain-points",
+    "competitor-intelligence",
+    "competitive-analysis",
     "content-strategy",
+    "viral-content-research",
+    "audience-research",
+    "positioning",
     "lead-generation"
   ]
 }
