@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trendradar-x-intelligence",
+  "version": "1.0.0",
+  "description": "Find high-signal customer pain points and questions on X, verify evidence, and turn them into actionable content opportunities.",
+  "author": {
+    "name": "Yvette Laurent"
+  },
+  "repository": "https://github.com/yvetteugc09-ai/trendradar-X-",
+  "license": "MIT",
+  "keywords": [
+    "x",
+    "twitter",
+    "social-listening",
+    "customer-research",
+    "pain-points",
+    "content-strategy",
+    "lead-generation"
+  ]
+}
